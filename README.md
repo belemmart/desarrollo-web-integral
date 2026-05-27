@@ -3,8 +3,8 @@ examen dx
 
 
 # Evaluación Diagnóstica de Git
-Nombre del Alumno: [Por completar]
-Matrícula/Código: [Por completar]
+Nombre del Alumno: Maria Belem Martin Godinez
+Matrícula/Código: 2330854
 
 ### Pregunta Práctica:
-Menciona brevemente un comando de la terminal de Linux o Windows que utilices con frecuencia y para qué sirve:
+El comando que utilizo con frecuencia es cd.., porque sirve para cambiar entre carpetas o directorios dentro de la terminal o el comando dir, porque permite ver los archivos y carpetas que hay dentro de un directorio.
